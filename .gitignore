@@ -1,0 +1,48 @@
+# Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.swp
+*.swo
+*.egg-info/
+*.egg
+
+# Virtual Environment
+.env
+.venv/
+env/
+venv/
+
+# Django
+*.log
+*.pot
+*.pyc
+__pycache__/
+db.sqlite3
+/media/
+staticfiles/
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Pytest / Coverage
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# Docker
+*.env
+docker-compose.override.yml
+
+# Render or other deployment
+*.log
